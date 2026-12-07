@@ -78,7 +78,11 @@ test('preserves code fences and literal Liquid; rejects invalid posts', () => {
 
 test('authorization requires configured secrets and S256; callback has a fixed destination', async () => {
   const data = { state: 's'.repeat(43), challenge: 'c'.repeat(43) };
-  assert.equal((await send('/authorize', data, { env: {} })).status, 503);
+  for (const name of Object.keys(env)) {
+    const response = await send('/authorize', data, { env: { ...env, [name]: '' } });
+    assert.equal(response.status, 503);
+    assert.equal((await response.json()).error, '운영 Worker에 설정이 필요합니다: ' + name);
+  }
   const url = new URL((await (await send('/authorize', data)).json()).url);
   assert.equal(url.searchParams.get('code_challenge_method'), 'S256');
   assert.equal(url.searchParams.get('state'), data.state);

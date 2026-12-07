@@ -103,7 +103,8 @@ export default {
     if (!['/authorize', '/publish'].includes(url.pathname)) return json({ error: '경로를 확인해 주세요.' }, 404);
     if (request.method !== 'POST') return json({ error: 'POST 요청이 필요합니다.' }, 405);
     try {
-      if (!env.GITHUB_CLIENT_ID || !env.GITHUB_CLIENT_SECRET) throw problem(503, 'GitHub App 연결 설정을 먼저 완료해 주세요.');
+      const missing = ['GITHUB_CLIENT_ID', 'GITHUB_CLIENT_SECRET'].filter(name => !env[name]);
+      if (missing.length) throw problem(503, '운영 Worker에 설정이 필요합니다: ' + missing.join(', '));
       const data = await readBody(request);
       if (url.pathname === '/publish') return json(await publish(data, env, callback));
       if (!base64url.test(data.state) || !base64url.test(data.challenge)) throw problem(400, '인증 요청을 다시 시작해 주세요.');
