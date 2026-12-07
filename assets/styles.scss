@@ -207,6 +207,7 @@ mark { background: #4d4428; color: #f7e8ab; padding: 2px 4px; }
   .social a { width: 32px; height: 32px; }
   .navigation { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; margin: 0; }
   .navigation a { flex-direction: column; justify-content: center; min-width: 0; min-height: 58px; font-size: 11px; padding: 9px 3px; gap: 6px; text-align: center; }
+  .navigation a.nav-tool { grid-column: 1 / -1; flex-direction: row; min-height: 36px; }
   .navigation svg { width: 14px; height: 14px; }
   .sidebar-search { grid-column: 1 / -1; }
   .sidebar-search .nav-label { display: none; }

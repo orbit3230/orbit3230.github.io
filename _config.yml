@@ -32,6 +32,7 @@ exclude:
   - tests/
   - comment-service/
   - quiz-service/
+  - programmers-service/
 
 # Optimize Jekyl SEO Tag
 logo: logo.png
@@ -75,3 +76,6 @@ comments:
 # Separate, persistent Korean history quiz service.
 quiz:
   api_url: "https://orbit-history-quiz.orbit3230.workers.dev"
+
+programmers:
+  api_url: "https://orbit-programmers.orbit3230.workers.dev"

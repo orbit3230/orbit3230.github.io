@@ -1,0 +1,22 @@
+.pg-editor { max-width: 48rem; margin: 0 auto 4rem; }
+.pg-editor h1 { margin-bottom: .4rem; }
+.pg-editor p { color: var(--muted); }
+.pg-editor form, .pg-editor fieldset, .pg-editor label { display: grid; gap: .6rem; }
+.pg-editor [hidden] { display: none; }
+.pg-editor form { gap: 1.2rem; }
+.pg-editor label { font-weight: 600; }
+.pg-editor input, .pg-editor select, .pg-editor textarea, .pg-editor button {
+  font: inherit; border-radius: .55rem; border: 1px solid #46504c;
+  background: #141a18; color: var(--text); padding: .65rem .8rem; min-width: 0;
+}
+.pg-editor textarea { width: 100%; resize: vertical; font-weight: normal; }
+.pg-editor textarea[name="code"], .pg-editor pre { font: .9rem/1.6 ui-monospace, monospace; tab-size: 4; }
+.pg-editor fieldset { margin: 0 0 1rem; padding: 1rem; min-width: 0; gap: 1rem; border: 1px solid #3a4640; border-radius: .85rem; }
+.pg-editor legend { padding: 0 .35rem; font-weight: 700; }
+.pg-fields { display: flex; align-items: end; gap: .75rem; flex-wrap: wrap; }
+.pg-fields label { flex: 1 1 7rem; }
+.pg-date { width: fit-content; }
+.pg-editor button, .pg-editor summary { cursor: pointer; }
+.pg-editor button:disabled { opacity: .6; cursor: wait; }
+.pg-editor .pg-primary { background: #a3e2c3; color: #10291d; font-weight: 700; justify-self: start; }
+.pg-editor pre { overflow: auto; max-height: 26rem; white-space: pre-wrap; overflow-wrap: anywhere; }

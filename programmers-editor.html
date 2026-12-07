@@ -1,0 +1,35 @@
+---
+layout: default
+permalink: /programmers/write/
+title: 프로그래머스 풀이 기록
+programmers_editor: true
+sitemap: false
+---
+<section class="pg-editor" data-api="{{ site.programmers.api_url | escape }}">
+  <h1>프로그래머스 풀이 기록</h1>
+  <p>여러 문제를 한 글에 담을 수 있습니다. 발행하려면 블로그 소유자의 GitHub 계정으로 인증하세요.</p>
+  <noscript>작성하려면 자바스크립트를 켜 주세요.</noscript>
+  <form id="pg-form" hidden>
+    <label class="pg-date">작성일<input name="date" type="date" required></label>
+    <div id="pg-problems"></div>
+    <button type="button" id="pg-add">+ 문제 추가</button>
+    <details id="pg-preview"><summary>마크다운 미리보기</summary><pre></pre></details>
+    <button class="pg-primary" type="submit">GitHub 인증 후 발행</button>
+  </form>
+  <p id="pg-status" role="status" aria-live="polite"></p>
+  <template id="pg-template">
+    <fieldset class="pg-problem">
+      <legend>문제</legend>
+      <div class="pg-fields">
+        <label>문제 번호<input name="number" type="text" inputmode="numeric" pattern="[1-9][0-9]*" maxlength="12" placeholder="12938" required></label>
+        <label>난이도<select name="level">
+          {% for level in (0..5) %}<option value="{{ level }}">Lv. {{ level }}</option>{% endfor %}
+        </select></label>
+        <button type="button" class="pg-remove">문제 삭제</button>
+      </div>
+      <label>풀이 코드 (C++)<textarea name="code" rows="9" required spellcheck="false"></textarea></label>
+      <label>코멘트<textarea name="comment" rows="3"></textarea></label>
+    </fieldset>
+  </template>
+</section>
+<script type="module" src="{{ '/assets/programmers-editor.js' | relative_url }}"></script>

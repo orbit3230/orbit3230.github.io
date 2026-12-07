@@ -11,6 +11,7 @@
 
   <link rel="stylesheet" href="{{ '/assets/modern-reading.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if page.quiz %}<link rel="stylesheet" href="{{ '/assets/history-quiz.css' | relative_url }}?v={{ site.time | date: '%s' }}">{% endif %}
+  {% if page.programmers_editor %}<link rel="stylesheet" href="{{ '/assets/programmers-editor.css' | relative_url }}">{% endif %}
   {%- seo -%}
   {%- feed_meta -%}
 

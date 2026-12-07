@@ -59,3 +59,7 @@ quiz-service/.wrangler/
 quiz-service/.dev.vars*
 quiz-service/.env*
 quiz-service/.private/
+
+programmers-service/.wrangler/
+programmers-service/.dev.vars*
+programmers-service/.env*
