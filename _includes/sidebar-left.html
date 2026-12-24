@@ -9,7 +9,7 @@
     <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>{% include icon.html name='user' %}<span class="nav-text"><span>블로그</span> <span>소개</span></span></a>
     <a class="nav-tool" href="{{ '/history-quiz/' | relative_url }}" {% if page.quiz %}aria-current="page"{% endif %}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h5M8 16h3"/></svg><span class="nav-text"><span>한국사</span> <span>퀴즈</span></span></a>
     <a class="nav-tool" href="{{ '/programmers/write/' | relative_url }}" {% if page.programmers_editor %}aria-current="page"{% endif %}>{% include icon.html name='code' %}<span class="nav-text"><span>프로그래머스</span> <span>풀이 기록</span></span></a>
-    <a class="nav-tool" href="{{ '/gangneung-drive/' | relative_url }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 11Q12 8 21 11M4 12Q11 13 11 21M20 12Q13 13 13 21"/><circle cx="12" cy="12" r="1.5"/></svg><span class="nav-text"><span>장내기능</span> <span>연습</span></span></a>
+    <a class="nav-tool" href="{{ '/gangneung-drive/' | relative_url }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 11Q12 8 21 11M4 12Q11 13 11 21M20 12Q13 13 13 21"/><circle cx="12" cy="12" r="1.5"/></svg><span class="nav-text"><span>운전면허</span> <span>연습</span></span></a>
   </nav>
   {% include search-box.html %}
   <button type="button" class="quick-search-trigger" hidden>빠른 검색 <kbd>Ctrl / ⌘ K</kbd></button>
